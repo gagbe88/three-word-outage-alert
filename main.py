@@ -13,8 +13,8 @@ OUTPUT_PATHS = (Path("/output/entry.txt"), Path("output/entry.txt"))
 
 CANDIDATES = [
     {
-        "alert": "Database Has Feelings",
-        "reason": "it refuses to commit and is seeing other replicas",
+        "alert": "Database Fears Commitment",
+        "reason": "it drops every write and is seeing other replicas",
         "wit": 10,
     },
     {
